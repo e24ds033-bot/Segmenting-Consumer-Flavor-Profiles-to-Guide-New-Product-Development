@@ -1,0 +1,2 @@
+# Segmenting-Consumer-Flavor-Profiles-to-Guide-New-Product-Development
+This unsupervised dataset clusters consumers by taste, diet, and texture preferences to guide food R&amp;D. By mapping 36 metrics into distinct flavor personas (e.g., "Health-Conscious Heat Seekers"), brand managers can engineer targeted recipes that perfectly match high-value, underserved niches instead of risking generic launches.
